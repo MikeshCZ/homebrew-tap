@@ -1,8 +1,8 @@
 class ClaudeCli < Formula
   desc "Simple CLI application for communicating with the Anthropic Claude API"
   homepage "https://github.com/MikeshCZ/claude-cli"
-  url "https://github.com/MikeshCZ/claude-cli/releases/download/v1.2.0/v1.2.0.tar.gz"
-  sha256 "d992728f6aeba846d2a48ce087404db6e5681041774d6149b99347326e0bafcd"
+  url "https://github.com/MikeshCZ/claude-cli/releases/download/v1.3.0/v1.3.0.tar.gz"
+  sha256 "3e297855f1b68e64473dd322aa9e1d332479f99ea160d51a74b2f89ac71b5f63"
   license "GPL-3.0-or-later"
 
   depends_on "jq"
