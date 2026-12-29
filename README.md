@@ -29,6 +29,14 @@ A CLI application for communicating with the Anthropic Claude API.
 brew install claude-cli
 ```
 
+### [Pavouk](https://github.com/MikeshCZ/Pavouk)
+
+A text-based web browser for the terminal. Supports macOS and Linux (glibc 2.35 or newer), both ARM and x86_64.
+
+```bash
+brew install pavouk
+```
+
 ### [Archive Quick Look](https://github.com/MikeshCZ/ArchiveQuickLook)
 
 A macOS QuickLook extension that enables quick preview of archive file contents directly in Finder.
