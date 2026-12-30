@@ -5,13 +5,13 @@ class Pavouk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.1.0/pavouk-v0.1.0-macos-arm64.tar.gz"
-      sha256 "968bbca16b5cdd74e78060e3597bfee383ef844acfddf0bc198e16b5d751541d"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.0/pavouk-v0.2.0-macos-arm64.tar.gz"
+      sha256 "f10d5c27f19dbd8a5d5527da9c219c6700b742e72ce0714ff60e912cb99c5827"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.1.0/pavouk-v0.1.0-macos-x86_64.tar.gz"
-      sha256 "45e24001c2beb39107b732ae0c50c8fdc7abca5f1097bc491c7aaf15c7498fe6"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.0/pavouk-v0.2.0-macos-x86_64.tar.gz"
+      sha256 "0378ce30f5e6a294f272fdd847fe55ca6e253fc37101153a94a5fa26f0d9fae1"
     end
   end
 
@@ -20,13 +20,13 @@ class Pavouk < Formula
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.1.0/pavouk-v0.1.0-linux-arm64.tar.gz"
-      sha256 "14252428d6fd347e7170cfd47d0b7fc00a71446096b7dbe40f35001b5103047c"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.0/pavouk-v0.2.0-linux-arm64.tar.gz"
+      sha256 "4004f62d09ed733e64de9782097a048a76402348303e090ad130da64dbe1df6c"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.1.0/pavouk-v0.1.0-linux-x86_64.tar.gz"
-      sha256 "e86b087404badd200306fce72d015e960e08e6c836be787d818ff2b502d44fef"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.0/pavouk-v0.2.0-linux-x86_64.tar.gz"
+      sha256 "b5a4b57c9479580fd7163cbf83aed1c62104b297b4b620e936abc978a7e8ac86"
     end
   end
 
@@ -48,6 +48,9 @@ class Pavouk < Formula
     <<~EOS
       Optional dependencies for audio, video and PDF documents in the terminal:
         brew install mpv tdf
+
+      Optional dependencies for YouTube videos (also require mpv):
+        brew install yt-dlp deno
 
       Optional dependency for pages that require JavaScript:
         #{firefox}
