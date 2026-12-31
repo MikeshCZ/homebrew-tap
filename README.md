@@ -37,6 +37,14 @@ A text-based web browser for the terminal. Supports macOS and Linux (glibc 2.35 
 brew install pavouk
 ```
 
+### [Term Hold'em](https://github.com/MikeshCZ/Term-Holdem)
+
+A no-limit Texas Hold'em game for the terminal, played against computer opponents. Supports macOS and Linux (glibc 2.34 or newer), both ARM and x86_64.
+
+```bash
+brew install term-holdem
+```
+
 ### [Archive Quick Look](https://github.com/MikeshCZ/ArchiveQuickLook)
 
 A macOS QuickLook extension that enables quick preview of archive file contents directly in Finder.
