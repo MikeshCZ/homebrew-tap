@@ -5,25 +5,25 @@ class TermHoldem < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.0.0/term-holdem-v1.0.0-macos-arm64.tar.gz"
-      sha256 "aea46ef5d3304b66fd6162732e94835fb9efb6c8ef4b92cadc4b5b09915d0801"
+      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.1.0/term-holdem-v1.1.0-macos-arm64.tar.gz"
+      sha256 "af4526aaac93a99074184b5ce0e4d9f75ef2fbfb4502cc0ae378d2cf0ca5f0db"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.0.0/term-holdem-v1.0.0-macos-x86_64.tar.gz"
-      sha256 "0b3731b8c3f865fea771ad890d17f9f6194eb89d5aeffc26442df93f77ea131a"
+      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.1.0/term-holdem-v1.1.0-macos-x86_64.tar.gz"
+      sha256 "08d5fff585a424b516bfda00ee19ae80a1b6413f8fd0db338983a224e66522e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.0.0/term-holdem-v1.0.0-linux-arm64.tar.gz"
-      sha256 "dc22140a8bdccda58880fd684f135eaff45d600fa387332abb30b299571240af"
+      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.1.0/term-holdem-v1.1.0-linux-arm64.tar.gz"
+      sha256 "9260fb7866f0e61f6e5bedaa53c5406ffd04a4ab17e237d913ea78cdfbce8e53"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.0.0/term-holdem-v1.0.0-linux-x86_64.tar.gz"
-      sha256 "672b98556ba09b78b173f2fd2808ceef2fa91fc68b6924c8566fa9be34dc94a2"
+      url "https://github.com/MikeshCZ/Term-Holdem/releases/download/v1.1.0/term-holdem-v1.1.0-linux-x86_64.tar.gz"
+      sha256 "8228b25faa2b994a711dc5b89890700f9444c3343480f9702c46ae4d1aacc972"
     end
   end
 
