@@ -5,13 +5,13 @@ class Pavouk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.1/pavouk-v0.2.1-macos-arm64.tar.gz"
-      sha256 "63b7d33f463e65b9135bfa782319e2636017d182fdc4bcec18732e93389103a7"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.3.0/pavouk-v0.3.0-macos-arm64.tar.gz"
+      sha256 "7e0760ace4b5ff9457c83fbdcc0bd49b1f50e295a69db6c1fe663debb892d377"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.1/pavouk-v0.2.1-macos-x86_64.tar.gz"
-      sha256 "72d9842ae0f49a970ff6cbed5e0c3bfb74e353712eb7f185c0018855000add4a"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.3.0/pavouk-v0.3.0-macos-x86_64.tar.gz"
+      sha256 "bdc4c631f6d902d364ad9f8cd71a97064b72f4446f46da177fb8100aa2ff0bb1"
     end
   end
 
@@ -20,13 +20,13 @@ class Pavouk < Formula
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.1/pavouk-v0.2.1-linux-arm64.tar.gz"
-      sha256 "02fd0f5ae86b03bb50e5ee59b306a07e05109c4e67c11d67044031998e1e751f"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.3.0/pavouk-v0.3.0-linux-arm64.tar.gz"
+      sha256 "7c98b3f38b3a93aaa8b5b31c1c6850a1d5414017cb32d5480af494f6071389aa"
     end
 
     on_intel do
-      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.2.1/pavouk-v0.2.1-linux-x86_64.tar.gz"
-      sha256 "f6aecda66166ba313b7768e930d5aa38a4504f3ecb0dc0b1305ac732bc3979f3"
+      url "https://github.com/MikeshCZ/Pavouk/releases/download/v0.3.0/pavouk-v0.3.0-linux-x86_64.tar.gz"
+      sha256 "b1f47cd7387dd4be498d0dcdbbaaf88bb391d5924fdc132255c5f4f4f6a4729d"
     end
   end
 
